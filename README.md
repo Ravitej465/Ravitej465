@@ -18,7 +18,7 @@ I'm an AI engineer and agentic AI architect in Dubai. I have ten years of enterp
 | Project | What it does | Status |
 |---|---|---|
 | [Portfolio](https://github.com/Ravitej465/Portfolio) | My website, with live 3D scenes, a contact form and a booking calendar | Live |
-| Local Speaking Assistant | Helps me learn, using my own notes and Microsoft Learn, with Qwen running on my Mac | In progress |
+| LearnAssist | Helps me learn, using my own notes and Microsoft Learn, with Qwen running on my Mac | In progress |
 | Private finance analysis | A downloaded model analyses my finances with the internet off | Code not published |
 | Mizan | An agent that answers UAE labour law questions | Code not published |
 | Document RAG agent | Built twice, to compare a managed service with my own pipeline | Code not published |
